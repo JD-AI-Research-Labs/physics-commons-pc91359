@@ -1,0 +1,42 @@
+{
+  "problem": "PC-91359",
+  "scope": "Selected technical tool input and output excerpts from the primary session, UTC. Parallel sessions omitted.",
+  "events": [
+    {
+      "start_utc": "2026-12-29T23:03:34.228Z",
+      "input_excerpt": "python3.11 -IB enumerate4.py",
+      "returned_utc": "2026-12-29T23:03:34.939Z",
+      "output_excerpt": "bound 2 columns (0, 0, 1, -1) (0, 0, 1, 1)\nbound 6 columns (0, 0, 1, -1) (0, 1, -1, 0) (0, 1, 0, -1) (1, -1, -1, -1) (1, 1, 1, 1)\nbound 8 columns (0, 0, 2, -2) (1, -1, -1, -1) (1, -1, 1, 1) (1, 1, -1, -1) (1, 1, 1, 1)\nbound 8 columns (0, 0, 1, -1) (0, 1, -1, 0) (0, 1, 0, -1) (1, -1, -1, -1) (1, 0, 0, 1) (1, 0, 1, 0) (1, 1, 0, 0)\nbound 10 columns (0, 0, 1, -1) (0, 1, -1, 0) (1, -1, -1, -1) (1, -1, -1, 1) (1, -1, 1, 1) (1, 0, 0, -1) (1, 1, 0, 0) (1, 1, 1, 1)\nbound 12 columns (1, -1, -1, -1) (1, -1, -1, 1) (1, -1, 1, -1) (1, -1, 1, 1) (1, 1, -1, -1) (1, 1, -1, 1) (1, 1, 1, -1) (1, 1, 1, 1)\nrays, nonzero orbits, vertices incl. zero, signed partitions 20 26 988 762"
+    },
+    {
+      "start_utc": "2026-12-29T23:08:28.763Z",
+      "input_excerpt": "python3.11 -IB check_be.py",
+      "returned_utc": "2026-12-29T23:08:28.998Z",
+      "output_excerpt": "B: 150361 75181 0\nE: 28170 14049 73"
+    },
+    {
+      "start_utc": "2026-12-29T23:13:25.410Z",
+      "input_excerpt": "python3.11 -IB enumerate4.py |tail -1",
+      "returned_utc": "2026-12-29T23:13:28.720Z",
+      "output_excerpt": "rays, nonzero orbits, vertices incl. zero, signed partitions 20 26 988 762"
+    },
+    {
+      "start_utc": "2026-12-29T23:13:25.410Z",
+      "input_excerpt": "python3.11 -IB check_be.py",
+      "returned_utc": "2026-12-29T23:13:28.720Z",
+      "output_excerpt": "case: tested boxes, certified leaves, outside leaves\nB: 150361 75181 0\nE: 28170 14049 73"
+    },
+    {
+      "start_utc": "2026-12-29T23:13:48.894Z",
+      "input_excerpt": "clang++ -O3 -std=c++17 tangent.cpp -o tangent && ./tangent > nodes && awk '{a+=$4;c+=$7;d+=$10}END{print NR,a,c,d,a+c+d}' nodes",
+      "returned_utc": "2026-12-29T23:13:51.894Z",
+      "output_excerpt": "81 1533264 1929402 2207024 5669690"
+    },
+    {
+      "start_utc": "2026-12-29T23:13:48.894Z",
+      "input_excerpt": "shasum -a 256 enumerate4.py check_be.py tangent.cpp",
+      "returned_utc": "2026-12-29T23:13:51.894Z",
+      "output_excerpt": "d4d27598b5f9b663f90134dac80f66aba3dd3731753f4944a5296fcb3dfc606f  enumerate4.py\n16b18964eb4d5d71849b179affe6442c30348128a2d366a356da7aac1d6118aa  check_be.py\n2b19136bc90601d73aa1434acfa0ad2da63ee3d9ac03520301ac86b32b11b039  tangent.cpp"
+    }
+  ]
+}
